@@ -14,9 +14,7 @@ groups:
       - {name: Francisco Madaleno, period: 2024 — present, at: DTU, role: co-supervisor, topic: Active learning causal discovery on simulators}
       - {name: Noam Katzir, period: 2024 — present, at: Technion, role: co-supervisor, topic: "Mobility-as-a-Service: how can emerging transport technologies increase mobility inclusiveness?"}
       - {name: Dang Viet Nguyen, period: 2023 — present, at: DTU, role: co-supervisor, topic: Proactive traffic control through AI and big data}
-      - {name: Xiaoyi Wu, period: 2023 — present, at: DTU, role: main supervisor, topic: Simulation and machine learning for the next generation of public transportation}
       - {name: Marta Conceição, period: 2022 — present, at: University of Lisbon, role: co-supervisor, topic: The impact of stress on decision-making and travel behaviour}
-      - {name: Lampros Yfantis, period: 2019 — present, at: University College London, role: co-supervisor, topic: Modelling and simulation of a Mobility-as-a-Service system integrating autonomous mobility on demand and public transport}
 
   - title: Current postdocs
     people:
@@ -25,6 +23,7 @@ groups:
 
   - title: PhD alumni
     people:
+      - {name: Xiaoyi Wu, period: 2023 — 2026, at: DTU, role: main supervisor, topic: Simulation and machine learning for the next generation of public transportation}
       - {name: Silke Kaiser, period: 2023 — 2026, at: Hertie School Berlin, role: co-supervisor, topic: Understanding mobility data using machine learning}
       - {name: Lorena Torres Lahoz, period: 2022 — 2025, at: DTU, role: main supervisor, topic: Machine learning for scenario discovery in emotional and behavioural modelling}
       - {name: Miguel Costa, period: 2020 — 2024, at: University of Lisbon, role: co-supervisor, topic: Objective and subjective safety mapping for urban cyclists}
